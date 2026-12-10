@@ -5,6 +5,7 @@ __pycache__/
 .env
 data/*.sqlite3
 docs/images/*.png
+!docs/images/*-sandbox-official.png
 !.gitkeep
 .DS_Store
 
