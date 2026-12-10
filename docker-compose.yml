@@ -1,0 +1,8 @@
+services:
+  campus-ussd:
+    build: .
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_PATH: /app/data/campus.sqlite3
+    volumes: ["./data:/app/data"]
+
