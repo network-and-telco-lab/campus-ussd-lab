@@ -3,7 +3,7 @@
 Les versions effectivement testées ici sont Python 3.13.15, FastAPI 0.115.6, Uvicorn 0.34.0, pytest 8.3.4 et HTTPX 0.28.1. La CI cible aussi Python 3.12, supporté par ce code.
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
 Les tests couvrent santé, accueil, choix invalide, navigation, doublon, capacité, isolation et champ manquant. Pour une démo réelle : démarrer Uvicorn, exécuter `python scripts/simulator.py`, puis choisir `1`, `1`, `1`, `1` pour un exemple de parcours. Les commandes `curl` encodent `+` avec `--data-urlencode`, ce qui évite qu'il devienne un espace.
